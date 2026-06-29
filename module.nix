@@ -164,6 +164,7 @@ inputs:
       mini-icons
       mini-pairs
       nvim-treesitter-textobjects
+      render-markdown-nvim
       # treesitter + grammars
       nvim-treesitter.withAllGrammars
       # This is for if you only want some of the grammars

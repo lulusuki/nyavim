@@ -7,4 +7,6 @@ return {
 	{ import = "plugins.conform" },
 	{ import = "plugins.which_key" },
 	{ import = "plugins.blink" },
+	{ import = "plugins.gitsigns" },
+	{ import = "plugins.render_markdown" }
 }
